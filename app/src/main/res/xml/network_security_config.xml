@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Разрешает локальный HTTP для Termux (127.0.0.1:8080) и ПК в LAN (192.168.x.x:8765) -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
